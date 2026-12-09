@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bull Danger 5 Rehberi · Brotato</title>
+<meta name="description" content="Brotato'da Bull ile Danger 5 nasıl geçilir: hasar hesabı, level-up sırası, kilitlenecek, alınacak ve alınmayacak itemler, petler ve burning.">
+<link rel="icon" href="../../../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">Just 5 Minutes, Mom</a>
+  <nav class="lang" aria-label="Dil"><a href="../en/">EN</a><a href="./" aria-current="page">TR</a></nav>
+</div>
+
+<header>
+  <h1>Bull · <span>Danger 5</span> Rehberi</h1>
+  <p class="sub">Brotato · Item ban kapalı · Xbox Series X'te kazanılan run'a göre hazırlandı. Item ve stat adları oyundaki gibi İngilizce.</p>
+  <nav class="toc" aria-label="İçindekiler"><a href="#nasil">Bull nasıl çalışır</a><a href="#hasar">Hasar</a><a href="#levelup">Level-up</a><a href="#itemler">Itemler</a><a href="#petler">Petler</a><a href="#burning">Burning</a><a href="#run">Videodaki run</a></nav>
+</header>
+
+<section id="nasil">
+  <h2>Bull nasıl çalışır</h2>
+  <ul>
+    <li>Silah takamaz. <b>Hasar aldığında patlar</b>, patlama etrafındaki düşmanlara vurur.</li>
+    <li>Başlangıç: +20 Max HP, +15 HP Regen, +10 Armor. Regen'den gelen her şey %50 fazla.</li>
+    <li>Tek cümleyle plan: <b>düşmanların içine dal, vurul, patla, Regen ile iyileş.</b></li>
+  </ul>
+  <div class="rule">En önemli kural: HP Regen, Max HP ve Armor'u her zaman yüksek tut; özellikle HP Regen geri kalmasın. Videodaki run 75 Regen ve 115 Max HP ile kazandı; Armor 16'da kalmasına rağmen bu ikisi yetti.</div>
+</section>
+
+<section id="hasar">
+  <h2>Hasar nasıl çalışır</h2>
+  <div class="formula">
+    <div>Patlama hasarı = Taban × Çarpan</div>
+    <div>Taban = 30 + 3 × (Melee + Ranged + Elemental)</div>
+    <div>Çarpan = 1 + % Damage + % Explosion Damage</div>
+  </div>
+
+  <div class="example">
+    <h3>Örnek 1: oyunun sonlarına doğru</h3>
+    <p>Melee + Ranged + Elemental toplamı 100, % Damage 40, % Explosion Damage 30.</p>
+    <p>Taban 30 + 300 = <b>330</b> · Çarpan 1 + 0,40 + 0,30 = <b>1,70</b> · Patlama 330 × 1,70 = <b>561</b></p>
+    <p>+8 stat kartı: taban 354, patlama <b>602</b> (+41)<br>+16% Damage kartı: çarpan 1,86, patlama <b>614</b> (+53)</p>
+    <p class="win">Burada % Damage kartı daha iyi.</p>
+  </div>
+
+  <div class="example">
+    <h3>Örnek 2: oyunun başında</h3>
+    <p>Stat toplamı 20, % Damage 0, % Explosion Damage 15 (1 Dynamite).</p>
+    <p>Taban 30 + 60 = <b>90</b> · Çarpan <b>1,15</b> · Patlama 90 × 1,15 = <b>103</b></p>
+    <p>+8 stat kartı: taban 114, patlama <b>131</b> (+28)<br>+16% Damage kartı: çarpan 1,31, patlama <b>118</b> (+15)</p>
+    <p class="win">Burada stat kartı daha iyi.</p>
+  </div>
+
+  <h3>Mantık</h3>
+  <ul>
+    <li>Stat kartı tabanı büyütür, % kartı tabanın yüzdesini ekler.</li>
+    <li>Taban küçükken yüzdesi de küçük kalır, o yüzden başta stat kartı kazanır.</li>
+    <li>Statlar biriktikçe taban büyür ve aynı yüzde daha çok hasar eder. Bir noktadan sonra % kartı öne geçer.</li>
+  </ul>
+  <h3>Diğer notlar</h3>
+  <ul>
+    <li>Melee, Ranged ve Elemental'ın her puanı aynı hasarı verir. Elemental ayrıca Blazemander'ı ve yanmayı güçlendirir.</li>
+    <li><b>% Explosion Damage</b> level-up'ta çıkmaz, sadece itemlerden gelir (Dynamite, Honey, Explosive Shells). Gördüğün an al.</li>
+    <li><b>Explosion Size</b> patlamanın kaç düşmana değeceğini belirler. Onu büyüten itemler çok nadir çıkar ve <b>Explosion Size 0 ile de kazanılıyor</b>. Peşine düşme, çıkarsa al.</li>
+  </ul>
+</section>
+
+<section id="levelup">
+  <h2>Level-up önceliği</h2>
+  <ol>
+    <li><b>Hasar: Melee, Ranged veya Elemental.</b> Üçü de aynı hasarı verir; kartta hangisinin sayısı büyükse onu al.</li>
+    <li><b>HP Regen</b></li>
+    <li><b>Max HP</b></li>
+    <li><b>Armor</b></li>
+    <li><b>% Damage:</b> stat toplamın (Melee + Ranged + Elemental) 40–50'ye ulaştıysa ve % Damage'in %20'nin altındaysa % Damage kartlarına önem ver. O noktadan sonra %10'luk bir kart, stat kartından daha çok hasar katar.</li>
+    <li><b>Speed:</b> wave 16'dan sonra, boss ve elite'ten kaçmak için.</li>
+  </ol>
+  <p><b>Alınmayacaklar (eksiye düşse de sorun değil):</b></p>
+  <div class="chips"><span class="chip">Attack Speed</span><span class="chip">Range</span><span class="chip">Life Steal</span><span class="chip">Crit</span><span class="chip">Engineering</span></div>
+  <p><b>Dodge:</b> Normalde Dodge'u ne artır ne azalt, olduğu gibi kalsın. Ama her saniye canını 1 azaltan bir item aldıysan (Blood Donation gibi) Dodge'u artırabilirsin.</p>
+</section>
+
+<section id="itemler">
+  <h2>Itemler</h2>
+  <p class="group-intro">Her item için verdiği (+), eksisi (−) ve neden bu listede olduğu. <i>"Bull'a dokunmaz"</i> yazan eksiler silah, Range, Crit, Attack Speed ya da Life Steal ile ilgilidir; Bull bunları kullanmadığı için hiçbir şey kaybetmezsin.</p>
+
+  <h3>Gördüğün an kilitle</h3>
+  <p class="group-intro">Build'in çekirdeği. Paran yetmese bile kilitle, gerekirse reroll ile peşine düş. Kilitli item bir sonraki shop'a aynı fiyatla taşınır.</p>
+  <div class="items lock">
+    <div class="item"><img src="../../../assets/items/Blood_Donation.png" alt=""><div><b>Blood Donation</b><p class="plus">+40 Harvesting</p><p class="minus">Saniyede 1 can kaybı. Bull için aslında artı: her saniye hasar aldığın için sürekli kendi kendine patlarsın.</p><p class="why">Hem ekonomi hem sürekli patlama. Sadece 1 tane al.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Dynamite.png" alt=""><div><b>Dynamite</b><p class="plus">+15% patlama hasarı</p><p class="minus free">yok</p><p class="why">Saf patlama hasarı. Her gördüğünü al, stacklenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Honey.png" alt=""><div><b>Honey</b><p class="plus">+10% patlama hasarı, +5% patlama boyutu, +3 Ranged</p><p class="minus">−3% Speed, −3% Dodge (küçük)</p><p class="why">Hasar, boyut ve stat bir arada. Her gördüğünü al, stacklenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Plastic_Explosive.png" alt=""><div><b>Plastic Explosive</b><p class="plus">+25% patlama boyutu</p><p class="minus free">yok</p><p class="why">Boyut veren en güçlü item, ama nadir çıkar. Çıkarsa kesin al.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Explosive_Shells.png" alt=""><div><b>Explosive Shells</b><p class="plus">+60% patlama hasarı, +15% patlama boyutu</p><p class="minus">−15% Damage</p><p class="why">İkisi aynı çarpana gidiyor, yani net +45% kalır, üstüne boyut. Çıkarsa kesin al.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Scared_Sausage.png" alt=""><div><b>Scared Sausage</b><p class="plus">Vurduğunda %25 şansla düşmanı yakar (Elemental ile güçlenir)</p><p class="minus free">yok</p><p class="why">Oyundaki yakma kaynağı bu. Bu olmadan diğer burning itemleri boşa gider.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Candle.png" alt=""><div><b>Candle</b><p class="plus">−10% düşman sayısı, +4 Elemental, +1 Regen</p><p class="minus">−5% Damage</p><p class="why">Daha az düşman, kalabalık birikmez; üstüne stat ve Regen.</p></div></div>
+    <div class="item"><img src="../../../assets/items/White_Flag.png" alt=""><div><b>White Flag</b><p class="plus">−5% düşman sayısı, +5 Harvesting</p><p class="minus free">yok</p><p class="why">Düşman azaltır, ekonomi verir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Focus.png" alt=""><div><b>Focus</b><p class="plus">+30% Damage</p><p class="minus">Her farklı silah için −3% Attack Speed (Bull'a dokunmaz)</p><p class="why">Bull için bedava +30% Damage.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Doc_Moth.png" alt=""><div><b>Doc Moth</b> (pet)<p class="plus">Aurasının içindeyken Regen ve Life Steal 2 katı</p><p class="minus free">yok</p><p class="why">Bull'un ana savunması Regen; bu onu ikiye katlar.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Regeneration_Potion.png" alt=""><div><b>Regeneration Potion</b><p class="plus">+3 Regen; canın %50'nin altına düşünce Regen 2 katı</p><p class="minus free">yok</p><p class="why">Tam tehlikeli anda iyileşmeyi ikiye katlar.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Mammoth.png" alt=""><div><b>Mammoth</b><p class="plus">+20 Melee, +5 Regen</p><p class="minus">−8% Damage, −3% Speed (Knockback Bull'a dokunmaz)</p><p class="why">+20 Melee patlamaya +60 taban hasar demek; −8% Damage'ı rahatça geçer.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Knot.png" alt=""><div><b>Knot</b><p class="plus">+15% Damage, +15 Max HP</p><p class="minus">Silahlar yükseltilemez (Bull'a dokunmaz)</p><p class="why">Tek itemde hem büyük hasar hem büyük can.</p></div></div>
+  </div>
+
+  <h3>Her gördüğünü al</h3>
+  <p class="group-intro">Eksisi Bull'a dokunmuyor, almak hiçbir zaman hata değil. Ama kilitlemeye ya da reroll yapmaya değmez; shop'ta çıktıysa al.</p>
+  <div class="items must">
+    <div class="item"><img src="../../../assets/items/Goat_Skull.png" alt=""><div><b>Goat Skull</b><p class="plus">+3 Melee</p><p class="minus">−2% Crit (Bull'a dokunmaz)</p><p class="why">Ucuz, stacklenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Defective_Steroids.png" alt=""><div><b>Defective Steroids</b><p class="plus">+2 Melee, +2 Max HP</p><p class="minus">−3% Attack Speed (Bull'a dokunmaz)</p><p class="why">Ucuz; stat ve can.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Little_Muscley_Dude.png" alt=""><div><b>Little Muscley Dude</b><p class="plus">+3 Melee, +5 Max HP</p><p class="minus">−15 Range (Bull'a dokunmaz)</p><p class="why">Stat ve can.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Head_Injury.png" alt=""><div><b>Head Injury</b><p class="plus">+6% Damage</p><p class="minus">−8 Range (Bull'a dokunmaz)</p><p class="why">% Damage.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Cyclops_Worm.png" alt=""><div><b>Cyclops Worm</b><p class="plus">+12% Damage</p><p class="minus">−12 Range (Bull'a dokunmaz)</p><p class="why">% Damage.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Missile.png" alt=""><div><b>Missile</b><p class="plus">+10% Damage</p><p class="minus">−4% Attack Speed (Bull'a dokunmaz)</p><p class="why">% Damage.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Alloy.png" alt=""><div><b>Alloy</b><p class="plus">+3 Melee, +3 Ranged, +3 Elemental</p><p class="minus">−6% Dodge</p><p class="why">Toplam +9 hasar statı.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Big_Arms.png" alt=""><div><b>Big Arms</b><p class="plus">+12 Melee, +6 Ranged</p><p class="minus">−3% Speed (küçük)</p><p class="why">Toplam +18 hasar statı, çok güçlü.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Gnome.png" alt=""><div><b>Gnome</b><p class="plus">+10 Melee, +10 Elemental</p><p class="minus">−20 Range (Bull'a dokunmaz), −20% toplama mesafesi</p><p class="why">Toplam +20 hasar statı, çok güçlü.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Medikit.png" alt=""><div><b>Medikit</b><p class="plus">+10 Regen ve zamanla Regen artışı</p><p class="minus">−10 Luck</p><p class="why">Büyük Regen.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Octopus.png" alt=""><div><b>Octopus</b><p class="plus">+12 Max HP, +5 Regen</p><p class="minus">−8% Crit (Bull'a dokunmaz)</p><p class="why">Can ve Regen.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Grind's_Magical_Leaf.png" alt=""><div><b>Grind's Magical Leaf</b><p class="plus">Her dalga sonu +3 Max HP, +1 Regen</p><p class="minus free">yok</p><p class="why">Erken alınırsa büyür.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Potato.png" alt=""><div><b>Potato</b><p class="plus">Her şeyden biraz: +3 Max HP, +2 Regen, +5% Damage, +1 Armor, +5 Luck…</p><p class="minus free">yok</p><p class="why">Her şeyi biraz artırır.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Clover.png" alt=""><div><b>Clover</b><p class="plus">+20 Luck</p><p class="minus">+6% Dodge (Dodge kuralına dikkat)</p><p class="why">Daha iyi item çıkar.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Glass_Cannon.png" alt=""><div><b>Glass Cannon</b><p class="plus">+25% Damage</p><p class="minus">−3 Armor</p><p class="why">Büyük % Damage, küçük Armor kaybı.</p></div></div>
+  </div>
+
+  <h3>Paran varsa al</h3>
+  <p class="group-intro">İyi ama ya pahalı ya da küçük bir gerçek eksisi var. Önce yukarıdaki iki liste, para artarsa bunlar.</p>
+  <div class="items cash">
+    <div class="item"><img src="../../../assets/items/Campfire.png" alt=""><div><b>Campfire</b><p class="plus">+2 Elemental, +2 Regen</p><p class="minus">−2% Speed (küçük)</p><p class="why">Stat ve Regen.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Ball_and_Chain.png" alt=""><div><b>Ball and Chain</b><p class="plus">+15% Damage, +3 Armor</p><p class="minus">−3% Speed</p><p class="why">Hasar ve Armor.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Silver_Bullet.png" alt=""><div><b>Silver Bullet</b><p class="plus">Boss ve elite'e +25% hasar</p><p class="minus free">yok</p><p class="why">Elite dalgaları ve wave 20 için.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Rip_and_Tear.png" alt=""><div><b>Rip and Tear</b><p class="plus">Düşman ölünce %20 şansla patlar (Melee ile güçlenir)</p><p class="minus">−5% Crit (Bull'a dokunmaz)</p><p class="why">Ekstra patlama.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Metal_Plate.png" alt=""><div><b>Metal Plate</b><p class="plus">+2 Armor</p><p class="minus">−3% Damage</p><p class="why">Armor için küçük bir hasar bedeli.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Warrior_Helmet.png" alt=""><div><b>Warrior Helmet</b><p class="plus">+3 Armor, +5 Max HP</p><p class="minus">−5% Speed</p><p class="why">Armor ve can.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Stone_Skin.png" alt=""><div><b>Stone Skin</b><p class="plus">Her kalıcı 1 Armor için +1 Max HP</p><p class="minus">−6% Attack Speed (Bull'a dokunmaz)</p><p class="why">Armor'un yüksekse ekstra can.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Panda.png" alt=""><div><b>Panda</b><p class="plus">+12 Max HP, +25 Luck</p><p class="minus">−5% Damage</p><p class="why">Can ve daha iyi itemler.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Tree.png" alt=""><div><b>Tree</b><p class="plus">Haritada daha çok ağaç (kırınca can veren meyve düşer)</p><p class="minus free">yok</p><p class="why">Ekstra iyileşme.</p></div></div>
+  </div>
+
+  <h3>Şartlı al</h3>
+  <div class="items cond">
+    <div class="item"><img src="../../../assets/items/Candy_Bag.png" alt=""><div><b>Candy Bag</b><p class="plus">Her dalga 8 puan rastgele stat</p><p class="minus">+10% fazla elite</p><p class="why">Elite'ler wave 11'de başladığı için sadece wave 10'a kadar al.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Robot_Arm.png" alt=""><div><b>Robot Arm</b><p class="plus">Her dalga sonu +3 Melee</p><p class="minus">Her dalga −1 Max HP</p><p class="why">Erken alırsan çok birikir. Wave 13'e kadar al, birden fazla alınabilir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Handcuffs.png" alt=""><div><b>Handcuffs</b><p class="plus">+8 Melee, +8 Ranged, +8 Elemental (toplam +24 hasar statı)</p><p class="minus">Max HP o anki değerinde kilitlenir</p><p class="why">Önce Max HP'yi yükselt, sonra al.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Weird_Ghost.png" alt=""><div><b>Weird Ghost</b><p class="plus">+3 Max HP</p><p class="minus">Sonraki dalgaya 1 HP ile başlarsın</p><p class="why">Regen'in yüksekse ve canını hemen toparlayabileceksen al (videodaki run'da alındı).</p></div></div>
+    <div class="item"><img src="../../../assets/items/Turret.png" alt=""><div><b>Turret</b><p class="plus">Ateş eden bir turret (Engineering ile güçlenir)</p><p class="minus free">yok</p><p class="why">Ekonomini sarsmayacaksa ekstra hasar.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Landmines.png" alt=""><div><b>Landmines</b><p class="plus">12 saniyede bir mayın bırakır (Engineering ile güçlenir)</p><p class="minus free">yok</p><p class="why">Ekonomini sarsmayacaksa ekstra hasar.</p></div></div>
+  </div>
+  <p class="note">Burning itemleri de şartlı: sadece Scared Sausage varsa (bkz. Burning).</p>
+
+  <h3>Kesinlikle alma</h3>
+  <div class="items never">
+    <div class="item"><img src="../../../assets/items/Torture.png" alt=""><div><b>Torture</b><p class="plus">+15 Max HP, saniyede 5 can</p><p class="minus">Başka hiçbir iyileşme çalışmaz (Regen, Doc Moth, meyve, crate)</p><p class="why">En büyük tuzak.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Triangle_of_Power.png" alt=""><div><b>Triangle of Power</b><p class="plus">+20% Damage, +1 Armor</p><p class="minus">Her hasar aldığında dalga sonuna kadar −2% Damage</p><p class="why">Bull sürekli vurulduğu için birkaç saniyede hasarın sıfırlanır.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Gentle_Alien.png" alt=""><div><b>Gentle Alien</b><p class="plus">+5% Damage, +2 Max HP</p><p class="minus">+5% düşman</p><p class="why">Düşman sayısını artırır; kalabalık birikir, patlama yetişemez.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Mouse.png" alt=""><div><b>Mouse</b><p class="plus">+5% Life Steal (işe yaramaz)</p><p class="minus">+10% düşman, −5 Harvesting</p><p class="why">Düşman sayısını artırır.</p></div></div>
+  </div>
+  <p class="note">Ayrıca sadece Life Steal, Attack Speed, Range ya da Crit veren itemler: Bull bunları kullanmaz.</p>
+</section>
+
+<section id="petler">
+  <h2>Petler</h2>
+  <p>Petler ekstra hasar sağlar; görünce al. Patlama sadece yakına vurur ve elite/boss saldırılarında çoğu zaman kaçmak gerekir. O anlarda sen vurulmadan hasar veren petler hayatta kalma şansını artırır.</p>
+  <div class="items must">
+    <div class="item"><img src="../../../assets/items/Doc_Moth.png" alt=""><div><b>Doc Moth</b><p class="why">Aurasında Regen 2 katı. En iyisi.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Bonk_Dog.png" alt=""><div><b>Bonk Dog</b><p class="why">5 saniyede bir patlayan atılma yapar; Melee ile güçlenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Blazemander.png" alt=""><div><b>Blazemander</b><p class="why">4 saniyede bir her yöne yakıcı ateş atar; Elemental ile güçlenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Catling_Gun.png" alt=""><div><b>Catling Gun</b><p class="why">Ateş eder, yakındaysan 2 kat hızlı; Ranged ile güçlenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Tyler.png" alt=""><div><b>Tyler</b><p class="why">Delip geçen şimşek atar; Engineering ve Elemental ile güçlenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Ratzilla.png" alt=""><div><b>Ratzilla</b><p class="why">Saldırır; Max HP ile güçlenir.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Lootworm.png" alt=""><div><b>Lootworm</b><p class="why">Materyal toplar, %10 şansla ikiye katlar. Paran varsa al.</p></div></div>
+  </div>
+</section>
+
+<section id="burning">
+  <h2>Burning</h2>
+  <ul>
+    <li>Yanmaya girmek için <b>önce Scared Sausage</b> gerekir (düşmanları yakan tek kaynak). Görürsen mutlaka al.</li>
+    <li>Sausage varsa bunlar işe yarar:</li>
+  </ul>
+  <div class="items must">
+    <div class="item"><img src="../../../assets/items/Fried_Rice.png" alt=""><div><b>Fried Rice</b><p class="plus">Yanan her düşman için +1 Regen</p><p class="why">En iyisi: yanma Regen'e dönüşür.</p></div></div>
+    <div class="item"><img src="../../../assets/items/Snake.png" alt=""><div><b>Snake</b><p class="plus">Yanma 1 düşmana daha yayılır</p><p class="minus">−1 Max HP</p></div></div>
+    <div class="item"><img src="../../../assets/items/Eyes_Surgery.png" alt=""><div><b>Eyes Surgery</b><p class="plus">Yanma %20 hızlı vurur, +1 Elemental</p><p class="minus">−10 Range (Bull'a dokunmaz)</p></div></div>
+    <div class="item"><img src="../../../assets/items/Greek_Fire.png" alt=""><div><b>Greek Fire</b><p class="plus">Yanma, düşmanın kalan canının %10'u kadar ek hasar verir</p></div></div>
+  </div>
+  <p><b>Sausage yoksa hiçbir burning itemi alma.</b> Boşa gider.</p>
+</section>
+
+<section>
+  <h2>Oyun içi notlar</h2>
+  <ul>
+    <li><b>Elite'ler (wave 11–18):</b> Elite'e direkt çarpma; yanındaki küçük düşmanlara çarp, patlama elite'e de vursun. Elite'in düşürdüğü crate 100 HP iyileştirir; canın azalınca al.</li>
+    <li><b>Wave 20:</b> iki boss geliyor. Son dalgalarda para en çok HP Regen, Max HP ve Armor'a gitsin.</li>
+  </ul>
+</section>
+
+<section id="run">
+  <h2>Videodaki kazanılan run</h2>
+  <p class="sub">Crash Zone · Danger 5 · Level 21 · wave 20</p>
+  <div class="stats">
+    <div class="stat"><b>115</b><span>Max HP</span></div>
+    <div class="stat"><b>75</b><span>HP Regen</span></div>
+    <div class="stat"><b>16</b><span>Armor</span></div>
+    <div class="stat"><b>107</b><span>Melee+Ranged+Elemental</span></div>
+    <div class="stat"><b>%47</b><span>% Damage</span></div>
+    <div class="stat"><b>0</b><span>Explosion Size</span></div>
+  </div>
+  <p>Yanma çalıştı (Scared Sausage ×2, Snake ×2, Eyes Surgery, Fried Rice). Candle ile −%10 düşman. Petler: Tyler, Blazemander, Bonk Dog, Catling Gun ×2, Ratzilla; üstüne Turret ve Landmines ×2.</p>
+</section>
+
+<footer>Just 5 Minutes, Mom · <a href="https://www.youtube.com/@just5minutesmom">youtube.com/@just5minutesmom</a> · Brotato | Every Character on Danger 5</footer>
+</main>
+</body>
+</html>
