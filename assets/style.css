@@ -26,7 +26,7 @@ li{margin:4px 0}
 .lang a{padding:3px 10px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);font-weight:800}
 .lang a[aria-current]{background:var(--accent);border-color:var(--accent);color:#1a0d05}
 .sub{color:var(--muted)}
-.rule{background:#3a2a17;border:1px solid var(--accent);border-radius:8px;padding:12px 14px;font-weight:700}
+.rule{margin:10px 0;background:#3a2a17;border:1px solid var(--accent);border-radius:8px;padding:12px 14px;font-weight:700}
 .formula{background:var(--panel);border-left:4px solid var(--accent);padding:12px 14px;border-radius:6px;font-weight:800;margin:10px 0}
 .formula div{margin:2px 0}
 .example{background:var(--panel);border-radius:8px;padding:12px 14px;margin:10px 0;font-variant-numeric:tabular-nums}
@@ -60,3 +60,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
 .card img{width:56px;height:56px}
 .card .links{display:flex;gap:10px;font-weight:800}
 @media (max-width:480px){h1{font-size:34px}h2{font-size:25px}}
+.table{overflow-x:auto;margin:8px 0 14px}
+table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums;background:var(--panel);border-radius:8px}
+th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-size:14px}
