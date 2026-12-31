@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineer Danger 5 Guide · Brotato</title>
+<meta name="description" content="Engineer on Danger 5 in Brotato: 6 Wrenches, turret damage math, stat priority, items to take and avoid, run stats.">
+<link rel="icon" href="../../../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="">Just 5 Minutes, Mom</a>
+  <nav class="lang" aria-label="Language"><a href="./" aria-current="page">EN</a><a href="../tr/">TR</a></nav>
+</div>
+
+<header>
+  <h1>Engineer · <span>Danger 5</span> Guide</h1>
+  <p class="sub">Brotato · Item bans off · Xbox Series X.</p>
+  <nav class="toc" aria-label="Contents"><a href="#how">How Engineer works</a><a href="#weapon">Weapon</a><a href="#damage">How damage works</a><a href="#stats">Stat priority</a><a href="#items">Items</a><a href="#pets">Pets</a><a href="#run">The video run</a></nav>
+</header>
+
+<section id="how">
+  <h2>How Engineer works</h2>
+  <p><b>The good</b></p>
+  <ul>
+    <li>Starts with <b>+10 Engineering</b>.</li>
+    <li><b>Every Engineering gain counts 25% more:</b> a card that says +6 gives <b>+7.5</b>.</li>
+    <li><b>Turrets are placed close together:</b> they all fire at the same spot.</li>
+  </ul>
+  <p><b>The bad: every bonus that raises damage is cut by 50%</b></p>
+  <ul>
+    <li><b>Explosion Damage is halved too:</b> Explosive Shells' +60 becomes <b>+30</b>, Dynamite's +15 becomes <b>+7.5</b>.</li>
+    <li><b>Bonus damage against bosses and elites is halved too:</b> Silver Bullet's +25 becomes <b>+12.5</b>.</li>
+    <li>% Damage, Melee, Ranged and Elemental Damage are halved as well.</li>
+    <li><b>Explosion Size is not halved,</b> so cards that grow the blast area work in full.</li>
+  </ul>
+  <p>The plan in one line: <b>collect 6 Wrenches, add more turrets, and let them do the killing while you run.</b></p>
+  <div class="rule">❤️ <b>Most important rule:</b> the turrets deal the damage, your job is to stay alive. While you grow the turrets, don't neglect <b>Max HP</b> and <b>Speed</b>.</div>
+</section>
+<section id="weapon">
+  <h2>Weapon: 6 Wrenches</h2>
+  <div class="gcards">
+    <figure><img src="../../../assets/cards/Wrench.png" alt="Wrench" loading="lazy"></figure>
+    <figure><img src="../../../assets/cards/Wrench_II.png" alt="Wrench II" loading="lazy"></figure>
+    <figure><img src="../../../assets/cards/Wrench_III.png" alt="Wrench III" loading="lazy"></figure>
+    <figure><img src="../../../assets/cards/Wrench_IV.png" alt="Wrench IV" loading="lazy"></figure>
+  </div>
+  <p>Start with a Wrench and buy only Wrenches. Each Wrench builds a turret, and the turret changes as the color goes up:</p>
+  <div class="table"><table>
+    <tr><th>Wrench</th><th>Its turret</th><th>Its hit</th></tr>
+    <tr><td>T1 (white)</td><td>Basic</td><td>10 + 80% of Engineering</td></tr>
+    <tr><td>T2 (blue)</td><td>Burning</td><td>Burn: 5 + 33% of Engineering per second, for 8 seconds</td></tr>
+    <tr><td>T3 (purple)</td><td>Laser</td><td>20 + 125% of Engineering, pierces enemies</td></tr>
+    <tr><td>T4 (red)</td><td>Explosive</td><td>25 + 150% of Engineering, hits an area</td></tr>
+  </table></div>
+  <ul>
+    <li><b>Get all 6 Wrenches as soon as you can;</b> take even white (T1) ones. Merging costs you a turret, so merge when the shop has a Wrench to put in its place.</li>
+    <li><b>Don't linger on T2.</b> Burning doesn't stack, so two turrets burning the same enemy don't hit twice as hard.</li>
+    <li><b>Get them all to T4.</b> Among the Wrench turrets, explosion cards only raise the T4's damage.</li>
+    <li><b>The Tool set gives Engineering:</b> 2 give <b>+1</b> · 3 give <b>+2</b> · 4 give <b>+3</b> · 5 give <b>+4</b> · 6 give <b>+5</b>. With Engineer's extra 25%, +5 becomes <b>6.25</b>.</li>
+  </ul>
+  <p><b>Wrenches aren't enough:</b> collect extra turrets, Tyler, Bot-O-Mine, Landmines and Medical Turret.</p>
+</section>
+<section id="damage">
+  <h2>How damage works</h2>
+  <div class="formula"><div><b>Turret damage = (the turret's own damage + the part from Engineering) × Explosion multiplier</b></div><div><b>Explosion multiplier = 1 + Explosion Damage</b> (only for exploding turrets and mines)</div></div>
+  <p>Remember that Explosion Damage is halved on Engineer: if the card says +60, <b>+30</b> goes into the math.</p>
+  <p><b>Example 1: early game.</b> T1 Wrench, Engineering 22.<br> 10 + 17.6 = turret hit <b>28</b><br> +3 Engineering card: <b>31</b> (+3), on every turret · A new Turret item: one more turret hitting for 28</p>
+  <p><b>Example 2: entering wave 20.</b> T4 Wrench, Engineering 48.75, Explosion Damage +60.<br> 25 + 73.1 = 98.1 · Multiplier 1.60 · turret hit <b>157</b><br> Explosive Shells: <b>186</b> (+29) · +6 Engineering card: <b>175</b> (+18) · Dynamite: <b>164</b> (+7)</p>
+  <p><b>The idea:</b></p>
+  <ul>
+    <li><b>Engineering grows every turret at once,</b> so the more turrets you have, the more it gives.</li>
+    <li><b>If you have T4 Wrenches, Explosive Shells is the card that gives the most.</b> Dynamite gives little, but it's cheap.</li>
+    <li><b>% Damage, Attack Speed, Range and Life Steal don't affect turrets.</b> Attack Speed only works with Improved Tools, and crit only with Pile of Books.</li>
+  </ul>
+</section>
+<section id="stats">
+  <h2>Stat priority</h2>
+  <p>Follow this order both at level-up and in the shop.</p>
+  <div class="rule"><b>Early in the game,</b> spend on Wrenches first, then on cheap turrets and Engineering items. Take Harvesting early too: the earlier you take it, the more it pays.</div>
+  <ol>
+    <li><b>Engineering</b></li>
+    <li><b>Max HP:</b> two bosses come at once on wave 20, and low HP can be gone in a few seconds.</li>
+    <li><b>Speed:</b> the turrets keep firing while you run, so Speed costs you no damage.</li>
+    <li><b>HP Regen</b></li>
+    <li><b>Dodge</b></li>
+    <li><b>Armor</b></li>
+    <li><b>Luck:</b> brings better cards to the shop.</li>
+  </ol>
+  <p><b>If you can't find extra turrets or damage cards:</b> try to raise HP Regen, Dodge and Armor so you can stay alive.</p>
+  <p><b>Attack Speed:</b> normally doesn't affect turrets. If you took the Improved Tools item, 50% of your Attack Speed speeds up the turrets too, and then Attack Speed is worth taking.</p>
+  <p><b>Crit Chance:</b> normally turrets can't crit. If you took the Pile of Books item, your turrets can crit too, and more Crit Chance means they crit more often. Then Crit Chance is worth taking.</p>
+  <p><b>Elites start at wave 11.</b> Don't get cornered; circle around your turrets, so enemies chasing you pass in front of them.</p>
+  <p><b>Don't take (fine if they go negative):</b> % Damage · Melee Damage · Ranged Damage · Life Steal · Range.</p>
+</section>
+<section id="items">
+  <h2>Items</h2>
+  <h3>✅ Take</h3>
+  <p><b>Take every turret you see:</b> Turret, Incendiary, Laser, Explosive and Medical Turret.</p>
+  <p><b>Take any item that raises Engineering, Max HP, Speed, HP Regen, Dodge or Armor when you see it.</b> If its downside is % Damage, Melee or Ranged Damage, don't think twice. Beyond those, these stand out:</p>
+  <div class="gcards">
+    <figure><img src="../../../assets/cards/Tyler.png" alt="Tyler" loading="lazy"><figcaption>Shoots 10 lightning bolts around it, and all of them grow with Engineering.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Bot_O_Mine.png" alt="Bot-O-Mine" loading="lazy"><figcaption>It shoots and also drops a mine every 5 seconds.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Landmines.png" alt="Landmines" loading="lazy"><figcaption>Mines grow with both Engineering and explosion cards.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Pocket_Factory.png" alt="Pocket Factory" loading="lazy"><figcaption>Every tree you cut down gives one more turret.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Tree.png" alt="Tree" loading="lazy"><figcaption>With Pocket Factory, more trees mean more turrets.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Explosive_Shells.png" alt="Explosive Shells" loading="lazy"><figcaption>Boosts T4 Wrenches and mines. The −15% Damage on the card doesn't affect turrets. The +60% Explosion Damage works as <b>+30%</b>, because Engineer cuts damage bonuses by 50%.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Dynamite.png" alt="Dynamite" loading="lazy"><figcaption>Boosts T4 Wrenches and mines. The +15% Explosion Damage works as <b>+7.5%</b>, because Engineer cuts damage bonuses by 50%.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Plastic_Explosive.png" alt="Plastic Explosive" loading="lazy"><figcaption>The blast area grows, so one explosion hits more enemies.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Clockwork_Wasp.png" alt="Clockwork Wasp" loading="lazy"><figcaption>Turrets fire faster, and you get Speed too.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Improved_Tools.png" alt="Improved Tools" loading="lazy"><figcaption>Half of your Attack Speed carries over to the turrets.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Pile_of_Books.png" alt="Pile of Books" loading="lazy"><figcaption>The only way to make turrets crit. Once you have it, take Crit Chance too: your turrets will crit more often.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Silver_Bullet.png" alt="Silver Bullet" loading="lazy"><figcaption>Turrets hit elites and bosses harder.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Robot_Arm.png" alt="Robot Arm" loading="lazy"><figcaption>Gives Engineering every wave, so it adds up to a lot if you take it early. Costs 1 Max HP every wave.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Strange_Book.png" alt="Strange Book" loading="lazy"><figcaption>Gives +1 Engineering for every permanent 1 Elemental Damage you have. After you take this card, every 4 Elemental Damage you pick up also adds 2.5 Engineering (damage bonuses are halved on Engineer, so 4 Elemental Damage on a card becomes 2, the book turns that into 2 Engineering, and Engineering counts 25% more, so it becomes 2.5).</figcaption></figure>
+    <figure><img src="../../../assets/cards/Nail.png" alt="Nail" loading="lazy"><figcaption>+5 Engineering grows every turret. Also, 20% of your Engineering is added to the Wrench's own hit, Bot-O-Mine's bullet and your pets' damage.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Lootworm.png" alt="Lootworm" loading="lazy"><figcaption>Collects materials while you run, and cuts down trees too.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Wandering_Bot.png" alt="Wandering Bot" loading="lazy"><figcaption>Slows nearby enemies, so it's easier to get away.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Fairy.png" alt="Fairy" loading="lazy"><figcaption>Turret, Landmines, Dynamite and Pencil are all Tier I, so HP Regen adds up. Tier IV cards lower it.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Bandana.png" alt="Bandana" loading="lazy"><figcaption>Piercing works on turrets too: their bullets pierce one more enemy. The minus % Damage on the card doesn't affect turrets.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Ricochet.png" alt="Ricochet" loading="lazy"><figcaption>Bouncing works on turrets too: the T4 Wrench's bullet explodes again at half damage on the enemy it bounces to. If you have a lot of T3 Wrenches, wait: after a Laser bounces, it pierces the remaining enemies at half damage. The minus % Damage on the card doesn't affect turrets.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Scared_Sausage.png" alt="Scared Sausage" loading="lazy"><figcaption>Turret hits can burn too, but the burn is weak.</figcaption></figure>
+  </div>
+  <h3>🚫 Don't take</h3>
+  <p>Don't spend money on % Damage or Attack Speed. Don't take these either:</p>
+  <div class="gcards">
+    <figure><img src="../../../assets/cards/Shackles.png" alt="Shackles" loading="lazy"><figcaption>Your Speed stays where it is. An Engineer who can't run dies.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Wisdom.png" alt="Wisdom" loading="lazy"><figcaption>% Damage doesn't affect turrets.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Vigilante_Ring.png" alt="Vigilante Ring" loading="lazy"><figcaption>It grows every wave, but % Damage doesn't affect turrets.</figcaption></figure>
+    <figure><img src="../../../assets/cards/Retromation_s_Hoodie.png" alt="Retromation's Hoodie" loading="lazy"><figcaption>Attack Speed does nothing for turrets. If you take the Improved Tools item, 50% of your Attack Speed also goes to the turrets' fire rate, and then this item is worth taking.</figcaption></figure>
+  </div>
+</section>
+<section id="pets">
+  <h2>🐾 Pets</h2>
+  <ul>
+    <li>Most pets don't grow with Engineering, so don't take pets for damage.</li>
+    <li><b>Lootworm:</b> collects materials and cuts down trees. Needs no stats.</li>
+    <li><b>Wandering Bot:</b> slows nearby enemies. Needs no stats.</li>
+    <li><b>Bot-O-Mine:</b> looks like a pet but is a structure; it grows with Engineering.</li>
+  </ul>
+</section>
+<section id="run">
+  <h2>The video run: Danger 5, wave 32</h2>
+  <p>Video link coming soon. It cleared wave 20 and reached wave 32 in Endless. (In Endless, Harvesting drops every wave.)</p>
+  <div class="table"><table>
+    <tr><th></th><th>After wave 5</th><th>After wave 10</th><th>Entering wave 20</th><th>End (wave 32)</th></tr>
+    <tr><td>Engineering</td><td>22</td><td>32</td><td>48</td><td>102</td></tr>
+    <tr><td>Max HP</td><td>23</td><td>54</td><td>110</td><td>136</td></tr>
+    <tr><td>Speed</td><td>−1</td><td>4</td><td>38</td><td>47</td></tr>
+    <tr><td>HP Regen</td><td>4</td><td>9</td><td>33</td><td>55</td></tr>
+    <tr><td>Dodge</td><td>0</td><td>6</td><td>22</td><td>59</td></tr>
+    <tr><td>Armor</td><td>1</td><td>2</td><td>10</td><td>27</td></tr>
+    <tr><td>Luck</td><td>10</td><td>41</td><td>47</td><td>69</td></tr>
+    <tr><td>Harvesting</td><td>13</td><td>56</td><td>102</td><td>10</td></tr>
+    <tr><td>Attack Speed</td><td>0</td><td>−5</td><td>−11</td><td>31</td></tr>
+    <tr><td>Crit Chance</td><td>0</td><td>2</td><td>−4</td><td>25</td></tr>
+    <tr><td>Wrenches</td><td>5×T1, 1×T2</td><td>3×T2, 3×T3</td><td>1×T3, 5×T4</td><td>6×T4</td></tr>
+    <tr><td>Extra turrets</td><td>1</td><td>1</td><td>4</td><td>5</td></tr>
+    <tr><td>Bot-O-Mine</td><td>0</td><td>0</td><td>1</td><td>3</td></tr>
+    <tr><td>Tyler</td><td>0</td><td>0</td><td>3</td><td>5</td></tr>
+    <tr><td>Medical Turret</td><td>0</td><td>0</td><td>3</td><td>3</td></tr>
+  </table></div>
+</section>
+
+<footer>Just 5 Minutes, Mom · <a href="https://www.youtube.com/@just5minutesmom">youtube.com/@just5minutesmom</a> · Brotato | Every Character on Danger 5</footer>
+</main>
+</body>
+</html>
